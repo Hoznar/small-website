@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Zápočet</title>
+</head>
+<body>
+    <!--Hlavička stránky-->
+    <header>
+        <div class="container flex">
+            <div>
+                <!--Celý nadpis stránky-->
+                <div class="title">
+                    <p>Hello, my name is</p>
+                    <hgroup>
+                        <h1>Jane Doe</h1>
+                        <p>Full-Stack Developer</p>
+                    </hgroup>
+                </div>
+                <p class="title__block"> I design and develop services for customers of all sizes, specializing in
+                    creating stylish, moderen websites, web services and online stores.</p>
+                <nav>
+                    <ul>
+                        <li><a href="#biography">Biography</a></li>
+                        <li><a href="#whatido">What I Do?</a></li>
+                        <li><a href="#awards">Awards</a></li>
+                        <li><a href="#experience">Experience</a></li>
+                        <li><a href="#portfolio">My Portfolio</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+            </div>
+            <div class="circle">
+                <img src="avatar2.svg" alt="Picture of Jane Doe">
+            </div>
+        </div>
+    </header>
+    <!--To nejdůležitější na stránce-->
+    <main>
+        <section>
+            <div class="container" id="biography">
+                <div class="biography">
+                    <figure>
+                        <img src="avatar2.svg" alt="Picture of Jane Doe">
+                        <figcaption>
+                            <h3>Jane Doe</h3>
+                            <p>Full-Stack Developer</p>
+                        </figcaption>
+                    </figure>
+                    <article>
+                        <h2>Biography</h2>
+                        <p> I'm a Freelancer Front-end Developer with over 3 year expirience. I'm from
+                            San Francisco. I code and create web elements for amazing people around the
+                            world. I like work with new people. New people new Expiriences.</p>
+                        <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. 
+                            Quis autem vel eum iure reprehenderit qui in ea voluptate velit 
+                            esse quam nihil molestiae consequatur, vel illum qui dolorem eum 
+                            fugiat quo voluptas nulla pariatur? Fusce consectetuer risus a nunc. Cras elementum. Suspendisse sagittis ultrices augue. 
+                            Curabitur sagittis hendrerit ante. Mauris metus.</p>
+                        <p> Phasellus enim erat, vestibulum vel, aliquam a, posuere eu, 
+                            velit. Nulla non lectus sed nisl molestie malesuada. 
+                            Pellentesque sapien. Integer pellentesque quam vel velit.Proin pede metus, 
+                            vulputate nec, fermentum fringilla, vehicula vitae, justo. 
+                            Phasellus et lorem id felis nonummy placerat.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container" id="whatido">
+                <h2>What I Do?</h2>
+                <div class="card">
+                    <article class="card__item card__item--modified">
+                        <img src="pencil-alt-solid.svg" alt="Pencil Icon">
+                        <h3>Web Design</h3>
+                        <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. 
+                            Morbi scelerisque luctus velit. Integer imperdiet lectus quis justo. In rutrum.</p>
+                    </article>
+                    <article class="card__item card__item--modified">
+                        <img src="desktop-solid.svg" alt="Desktop Icon">
+                        <h3>Web Developer</h3>
+                        <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. 
+                            Morbi scelerisque luctus velit. Integer imperdiet lectus quis justo. In rutrum.</p>
+                    </article>
+                    <article class="card__item card__item--modified">
+                        <img src="bullseye-solid.svg" alt="Bullseye Icon">
+                        <h3>Seo Marketing</h3>
+                        <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. 
+                            Morbi scelerisque luctus velit. Integer imperdiet lectus quis justo. In rutrum.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+        <section>
+            <div class="container" id="awards">
+                <h2>Awards</h2>
+                <div class="card award">
+                    <div class="card__item award__box">
+                        <img src="trophy-solid.svg" alt="Trophy Icon">
+                        <span>Creative Designer</span>
+                    </div>
+                    <div class="card__item award__box">
+                        <img src="trophy-solid.svg" alt="Trophy Icon">
+                        <span>Yearly Best Performer</span>
+                    </div>
+                    <div class="card__item award__box">
+                        <img src="trophy-solid.svg" alt="Trophy Icon">
+                        <span>Best Learner Award</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!--Další informace-->
+    <section>
+        <div class="container" id="experience">
+            <h2>Experience</h2>
+            <div class="card card--secondary">
+                <div class="card__item card__item--secondary">
+                    <div>
+                        <span class="job-time"><time datetime="2021-02">Feb 2021</time> - <time datetime="2023">Present</time></span>
+                        <span class="job-card">Full Time</span>
+                    </div>
+                    <article class="item__border">
+                        <h3>Google LLC - Sr. Front-end Engineer</h3>
+                        <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. 
+                            Donec quis nibh at felis congue commodo. 
+                            Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.
+                            Nullam at arcu a est sollicitudin euismod. Sed ac dolor sit amet purus malesuada congue.</p>
+                    </article>
+                </div>
+                <div class="card__item card__item--secondary">
+                    <div>
+                        <span class="job-time"><time datetime="2020-03">Mar 2020</time> - <time datetime="2023">Present</time></span>
+                        <span class="job-card job-card--secondary">Part Time</span>
+                    </div>
+                    <article class="item__border">
+                        <h3>Ridian IT - Visual Designer</h3>
+                        <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. 
+                            Donec quis nibh at felis congue commodo. 
+                            Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.
+                            Nullam at arcu a est sollicitudin euismod. Sed ac dolor sit amet purus malesuada congue.</p>
+                    </article>
+                </div>
+                <div class="card__item card__item--secondary">
+                    <div>
+                        <span class="job-time"><time datetime="2019-01">Jan 2019</time> - <time datetime="2023">Present</time></span>
+                        <span class="job-card">Full Time</span>
+                    </div>
+                    <article class="item__border">
+                        <h3>IB Themes - Animation Artist</h3>
+                        <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. 
+                            Donec quis nibh at felis congue commodo. 
+                            Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos hymenaeos.
+                            Nullam at arcu a est sollicitudin euismod. Sed ac dolor sit amet purus malesuada congue.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="container" id="portfolio">
+            <h2>My Portfolio</h2>
+            <div class="portfolio">
+                <article>
+                    <img src="https://dummyimage.com/640x360/f7f7ff/555" alt="Portfolio placeholder image">
+                    <hgroup>
+                        <h3>Lorem Ipsum</h3>
+                        <p><time datetime="2305-07-13">07/13/2305</time></p>
+                    </hgroup>
+                    <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nulla turpis magna, cursus sit amet, 
+                        suscipit a, interdum id, felis. Etiam commodo dui eget wisi. Nulla turpis magna, 
+                        cursus sit amet, suscipit a, interdum id, felis.</p>
+                </article>
+                <article>
+                    <img src="https://dummyimage.com/640x360/f7f7ff/555" alt="Portfolio placeholder image">
+                    <hgroup>
+                        <h3>Lorem Ipsum</h3>
+                        <p><time datetime="2305-07-13">07/13/2305</time></p>
+                    </hgroup>
+                    <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nulla turpis magna, cursus sit amet, 
+                        suscipit a, interdum id, felis. Etiam commodo dui eget wisi. Nulla turpis magna, 
+                        cursus sit amet, suscipit a, interdum id, felis.</p>
+                </article>
+                <article>
+                    <img src="https://dummyimage.com/640x360/f7f7ff/555" alt="Portfolio placeholder image">
+                    <hgroup>
+                        <h3>Lorem Ipsum</h3>
+                        <p><time datetime="2305-07-13">07/13/2305</time></p>
+                    </hgroup>
+                    <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nulla turpis magna, cursus sit amet, 
+                        suscipit a, interdum id, felis. Etiam commodo dui eget wisi. Nulla turpis magna, 
+                        cursus sit amet, suscipit a, interdum id, felis.</p>
+                </article>
+                <article>
+                    <img src="https://dummyimage.com/640x360/f7f7ff/555" alt="Portfolio placeholder image">
+                    <hgroup>
+                        <h3>Lorem Ipsum</h3>
+                        <p><time datetime="2305-07-13">07/13/2305</time></p>
+                    </hgroup>
+                    <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nulla turpis magna, cursus sit amet, 
+                        suscipit a, interdum id, felis. Etiam commodo dui eget wisi. Nulla turpis magna, 
+                        cursus sit amet, suscipit a, interdum id, felis.</p>
+                </article>
+                <article>
+                    <img src="https://dummyimage.com/640x360/f7f7ff/555" alt="Portfolio placeholder image">
+                    <hgroup>
+                        <h3>Lorem Ipsum</h3>
+                        <p><time datetime="2305-07-13">07/13/2305</time></p>
+                    </hgroup>
+                    <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nulla turpis magna, cursus sit amet, 
+                        suscipit a, interdum id, felis. Etiam commodo dui eget wisi. Nulla turpis magna, 
+                        cursus sit amet, suscipit a, interdum id, felis.</p>
+                </article>
+                <article>
+                    <img src="https://dummyimage.com/640x360/f7f7ff/555" alt="Portfolio placeholder image">
+                    <hgroup>
+                        <h3>Lorem Ipsum</h3>
+                        <p><time datetime="2305-07-13">07/13/2305</time></p>
+                    </hgroup>
+                    <p> Lorem ipsum dolor sit amet, consectetuer adipiscing elit. Nulla turpis magna, cursus sit amet, 
+                        suscipit a, interdum id, felis. Etiam commodo dui eget wisi. Nulla turpis magna, 
+                        cursus sit amet, suscipit a, interdum id, felis.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+    <!--Patička stránky-->
+    <section>
+        <div class="container" id="contact">
+            <h2>Contact</h2>
+            <div class="flex flex__contact">
+                <section class="contact">
+                    <h3>What's your story? Get in touch</h3>
+                    <p>Always avialable for freelancing if the right project comes along,
+                        Feel free to contact me.</p>
+                    <div class="contact__item">
+                        <img src="map-marker-alt-solid.svg" alt="Marker Icon">
+                        <address>Champ de Mars, 5 Av. Anatole France, 75007 Paris, Francie</address>
+                    </div>
+                    <div class="contact__item">
+                        <img src="envelope-regular.svg" alt="Enelope Icon">
+                        <address>support@domain.com</address>
+                    </div>
+                    <div class="contact__item">
+                        <img src="mobile-alt-solid.svg" alt="Mobile Icon">
+                        <address>555-2368</address>
+                    </div>
+                </section>
+                <!--Předloha pro vyplnění textových boxů-->
+                <section class="contact__form">
+                    <h3>Say Something</h3>
+                    <form>
+                        <input name="name" placeholder="Full name" class="form__item">
+                        <input name="email" type="email" placeholder="Email address" class="form__item">
+                        <input name="subject" placeholder="Subject" class="form__item form__item--secondary">
+                        <textarea name="comment" placeholder="Type comment" class="form__item form__item--secondary"></textarea>
+                        <button>Send Message</button>
+                    </form>
+                </section>
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2624.9916256937586!2d2.2922926156743895!3d48.858370079287475!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47e66fe1f3bfb4ad%3A0x7bd31375becf28cd!2sEiffelova%20v%C4%9B%C5%BE%2C%205%20Av.%20Anatole%20France%2C%2075007%20Paris%2C%20Francie!5e0!3m2!1scs!2scz!4v1681908673714!5m2!1scs!2scz" 
+            width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+    <footer>
+        <div class="container flex">
+            <div>
+                <img src="twitter-square-brands.svg" alt="Twitter Logo Link">
+                <img src="facebook-square-brands.svg" alt="Facebook Logo Link">
+            </div>
+            <small>© Lorem ipsum dolor sit amet 2022</small>
+        </div>
+    </footer>
+</body>
+</html>
