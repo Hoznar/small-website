@@ -15,3 +15,7 @@ Cílem bylo samostatně převést grafickou předlohu do funkční webové strá
 - Vlastní CSS styly
 - Responzivní rozložení stránky
 - Práci s obrázky a SVG grafikou
+
+## Náhled
+
+![Example](example.png)
